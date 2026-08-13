@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stickto"
+version = "0.1.0"
+description = "Sticky notes that stay on top and can follow a target window"
+readme = "README.md"
+authors = [{ name = "StickTo Authors" }]
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = [
+    "PyQt6>=6.0.0",
+]
+keywords = ["sticky-notes", "desktop", "x11", "wayland", "pyqt6", "pin-to-window"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Environment :: X11 Applications :: Qt",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+stickto = "stickto:main"
+
+[tool.setuptools]
+py-modules = [
+    "stickto",
+    "st_app",
+    "st_config",
+    "st_note",
+    "st_note_actions",
+    "st_note_bottombar",
+    "st_note_drag",
+    "st_note_menu",
+    "st_note_tracking",
+    "st_note_ui",
+    "st_xdotool",
+]

@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=StickTo
+GenericName=Sticky Notes
+Comment=Sticky notes that stay on top and follow target windows
+Exec=stickto
+Icon=stickto
+Terminal=false
+Categories=Utility;TextEditor;
+StartupNotify=true
+StartupWMClass=stickto
+Keywords=notes;sticky;pin;memo;todo;
+X-GNOME-Autostart-enabled=true
